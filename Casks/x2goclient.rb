@@ -4,7 +4,7 @@ cask "x2goclient" do
 
   url "https://github.com/ngtech/x2goclient-macos/releases/download/v#{version}-macos-arm64/X2GoClient-#{version}-macos-arm64.dmg"
   name "X2Go Client"
-  desc "Remote desktop client patched for Apple Silicon and modern macOS"
+  desc "Remote desktop client patched for Apple Silicon"
   homepage "https://github.com/ngtech/x2goclient-macos"
 
   livecheck do
@@ -13,6 +13,7 @@ cask "x2goclient" do
     strategy :github_latest
   end
 
+  depends_on :macos
   depends_on arch: :arm64
   depends_on cask: "xquartz"
 
