@@ -13,9 +13,9 @@ cask "x2goclient" do
     strategy :github_latest
   end
 
-  depends_on :macos
   depends_on arch: :arm64
   depends_on cask: "xquartz"
+  depends_on :macos
 
   app "x2goclient.app"
 
